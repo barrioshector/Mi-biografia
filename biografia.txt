@@ -1,4 +1,8 @@
-Mi nombre es Hector barrios y tengo 23 años  
-Mi pasa tiempos favorito es la aventura  
+Mi nombre: Hector barrios 
+edad: 23 años  
 estudios: bachiller y tambien hice un curso en el sena de 
 construccion tecnico
+lenguaje de programacion favorito: java
+pasatiempo: Mi pasa tiempos favorito es la aventura  
+mi familia: personas humildes que siempre buscan los mejor para la familia 
+haciendo todo lo posible para que salgamos adelante 
